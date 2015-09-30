@@ -1,1 +1,1 @@
-Welcome to the jstarted.com wiki!
+* [Media Queries](https://github.com/ykob/jstarted.com/wiki/Media-Queries)
